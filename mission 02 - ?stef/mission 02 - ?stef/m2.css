@@ -1,0 +1,129 @@
+body {
+  background-color: #000000;
+  color: #00ff41;
+  font-family: "Courier New", Courier, monospace;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  overflow: hidden;
+  text-shadow: 0 0 5px #00ff41;
+}
+
+.container {
+  width: 90%;
+  max-width: 600px;
+  padding: 30px;
+  border: 2px solid #00ff41;
+  box-shadow: 0 0 25px #00ff41;
+  background-color: rgba(0, 10, 0, 0.7);
+  z-index: 10;
+  border-radius: 8px;
+}
+
+h1 {
+  font-size: 2.5em;
+  text-align: center;
+  border-bottom: 2px solid #00ff41;
+  padding-bottom: 15px;
+  margin-bottom: 25px;
+}
+
+.highlight {
+  color: #ff00ff;
+  text-shadow: 0 0 10px #ff00ff;
+  font-weight: bold;
+  font-style: italic;
+}
+
+.matrix-button {
+  background-color: #003300;
+  color: #00ff41;
+  border: 1px solid #00ff41;
+  padding: 12px 20px;
+  font-size: 1.2em;
+  cursor: pointer;
+  margin-top: 25px;
+  width: 100%;
+  transition: all 0.3s;
+  text-shadow: 0 0 5px #00ff41;
+  border-radius: 3px;
+}
+
+.matrix-button:hover {
+  background-color: #00ff41;
+  color: #000000;
+  box-shadow: 0 0 20px #00ff41;
+}
+
+.data-box {
+  margin-top: 15px;
+  padding: 15px;
+  border: 1px dotted #008800;
+  font-size: 1.2em;
+  border-radius: 3px;
+}
+
+input[type="number"],
+select {
+  background-color: #000;
+  color: #00ff41;
+  border: 1px solid #008800;
+  padding: 10px;
+  box-sizing: border-box;
+  font-size: 1.1em;
+  text-shadow: 0 0 5px #00ff41;
+  margin-bottom: 10px;
+  border-radius: 3px;
+  appearance: none;
+  -moz-appearance: none;
+  -webkit-appearance: none;
+}
+
+.input-group {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.input-group input,
+.input-group select {
+  flex-grow: 1;
+}
+
+.label {
+  color: #00ff41;
+  margin-bottom: 5px;
+  display: block;
+  font-size: 1em;
+}
+
+.flag {
+  font-size: 1.5em;
+  margin-right: 5px;
+}
+
+@keyframes flicker {
+  0%,
+  19%,
+  21%,
+  23%,
+  25%,
+  54%,
+  56%,
+  100% {
+    opacity: 1;
+  }
+  20%,
+  22%,
+  24%,
+  55% {
+    opacity: 0.9;
+  }
+}
+
+.glitch {
+  animation: flicker 4s infinite alternate;
+}
