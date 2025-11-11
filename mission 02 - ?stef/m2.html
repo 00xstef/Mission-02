@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Financial Matrix: Currency Conversion</title>
+    <link rel="stylesheet" href="m2.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Main Header -->
+      <h1 id="title" class="glitch">
+        <span class="highlight">C</span>URRENCY MATRIX
+      </h1>
+      <p id="output-text">
+        System Online. Select currencies and input amount to execute conversion.
+      </p>
+
+      <!-- Conversion Input Group -->
+      <label for="amount-input" class="label">Amount to Convert:</label>
+      <input
+        type="number"
+        id="amount-input"
+        value="100.00"
+        min="0"
+        step="0.01"
+      />
+
+      <div class="input-group">
+        <div>
+          <label for="source-currency" class="label">Source Currency:</label>
+          <div style="display: flex; align-items: center">
+            <span id="source-flag" class="flag">🇺🇸</span>
+            <select id="source-currency"></select>
+          </div>
+        </div>
+        <div>
+          <label for="target-currency" class="label">Target Currency:</label>
+          <div style="display: flex; align-items: center">
+            <span id="target-flag" class="flag">🇪🇺</span>
+            <select id="target-currency"></select>
+          </div>
+        </div>
+      </div>
+
+      <button id="sequence-button" class="matrix-button">
+        > CONVERT CURRENCY <
+      </button>
+
+      <!-- Main Output Box -->
+      <div id="status-box" class="data-box">
+        <span class="highlight">RESULT:</span>
+        <span id="conversion-result">0.00</span>
+      </div>
+
+      <!-- Demonstrates the loop/operator requirement -->
+      <div id="loop-result" class="data-box">
+        <span class="highlight">SECURITY CHECK:</span>
+        <span id="security-check-status">Running validation...</span>
+      </div>
+    </div>
+
+    <script src="m2.js"></script>
+  </body>
+</html>
